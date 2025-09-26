@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HIKARI — Espaço de Terapias Integradas</title>
+  <meta name="description" content="HIKARI — Espaço de Terapias Integradas: terapias capilares, massoterapia, SeiTai, HeadSpa e experiências de bem-estar." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7f9f8;
+      --card:#ffffff;
+      --muted:#6b7280;
+      
+      --accent-2:#29a04a;
+      --radius:14px;
+      --maxwidth:1100px;
+      color-scheme: light;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;-webkit-font-smoothing:antialiased}
+    a{color:var(--accent);text-decoration:none}
+
+    /* Layout */
+    .wrap{max-width:var(--maxwidth);margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:16px}
+    .logo{width:72px;height:72px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,var(--accent),var(--accent-2));box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .logo img{width:60px;height:60px;object-fit:contain}
+    .brand h1{margin:0;font-size:18px;letter-spacing:-0.2px}
+    .brand p{margin:0;font-size:13px;color:var(--muted)}
+
+    nav{display:flex;gap:14px;align-items:center}
+    .nav-link{font-weight:600;color:#0f172a;padding:10px 14px;border-radius:10px}
+    .nav-cta{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;margin-top:32px;align-items:center}
+    .hero-text h2{font-size:32px;margin:0 0 12px 0}
+    .lead{color:var(--muted);line-height:1.6}
+    .badge{display:inline-block;padding:8px 12px;background:#eef7ee;border-radius:999px;color:var(--accent);font-weight:700;margin-bottom:14px}
+    .services{display:flex;gap:14px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+
+    /* Right column */
+    .hero-card{background:linear-gradient(180deg,#ffffff, #f3f7f4);padding:22px;border-radius:14px;box-shadow:0 10px 30px rgba(17,24,39,0.06)}
+    .hero-card h3{margin:0 0 8px 0}
+    .hero-card p{margin:0 0 12px 0;color:var(--muted)}
+    .book-btn{display:inline-block;padding:12px 16px;background:var(--accent);color:#fff;border-radius:12px;font-weight:700}
+
+    /* Offerings */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+    .service{padding:20px;border-radius:12px;background:linear-gradient(180deg, #fff, #fbfdfb);border:1px solid rgba(16,24,40,0.04)}
+    .service h4{margin:0 0 8px 0}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Testimonials + Contact */
+    .split{display:grid;grid-template-columns:1fr 360px;gap:22px;margin-top:34px}
+
+    /* Footer */
+    footer{margin-top:40px;padding:18px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .split{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns:1fr}
+      nav{display:none}
+      header{flex-direction:column;align-items:flex-start;gap:18px}
+      .logo{width:56px;height:56px}
+      .hero-text h2{font-size:24px}
+    }
+
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;background:#f1f6f2;border-radius:999px;color:var(--accent);font-weight:600}
+    .rating{color:#f59e0b;font-weight:700}
+
+    form input, form textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #e6ece6;background:#fff}
+    form label{font-weight:600;font-size:13px;margin-bottom:6px;display:block}
+    .form-row{display:flex;gap:12px}
+    .form-row > *{flex:1}
+    .btn-primary{background:var(--accent);color:#fff;padding:12px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <img src="imagens/logohiraki.png" alt="Hikari logo" />
+        </div>
+        <div>
+          <h1>HIKARI</h1>
+          <p>Espaço de Terapias Integradas — bem-estar, cuidado capilar e relaxamento</p>
+        </div>
+      </div>
+
+      <nav aria-label="Menu principal">
+        <a class="nav-link" href="#servicos">Serviços</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-cta" href="#contato">Agende</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <span class="badge">Experiência personalizada</span>
+        <h2>Transforme cuidado em bem-estar profundo</h2>
+        <p class="lead">No HIKARI oferecemos terapias integradas pensadas para restaurar equilíbrio físico e emocional — terapias capilares, massoterapia, SeiTai e HeadSpa com profissionais capacitados e ambiente acolhedor.</p>
+
+        <div class="services">
+          <div class="card">
+            <strong>Profissionais qualificados</strong>
+            <div class="muted" style="margin-top:8px;font-size:14px">Equipe formada por terapeutas certificados e com atendimento humanizado.</div>
+          </div>
+          <div class="card">
+            <strong>Ambiente relaxante</strong>
+            <div class="muted" style="margin-top:8px;font-size:14px">Sala privativa, aromas suaves e protocolos seguros.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px">
+          <a class="btn-primary" href="#contato">Agende uma avaliação</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3>Atendimento</h3>
+        <p class="muted">Sessões presenciais e pacotes personalizados. Atendimento por hora e acompanhamento contínuo.</p>
+        <p style="margin:10px 0 14px"><strong>Contato rápido:</strong><br><br><a href="https://wa.me/47988952809" target="_blank" rel="noopener">WhatsApp: (47) 98895-2809</a></p>
+        <div style="display:flex;gap:10px;align-items:center">
+          <div>
+            <div class="muted" style="font-size:12px"></div>
+            
+          </div>
+          <div style="margin-left:auto"><span class="pill">Protocolos seguros</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="grid" aria-label="Serviços">
+      <article class="service">
+        <h4>Terapia Capilar</h4>
+        <p>Tratamentos para fortalecimento, queda e saúde do couro cabeludo — técnicas manuais, máscaras terapêuticas e aconselhamento nutricional.</p>
+      </article>
+      <article class="service">
+        <h4>Massoterapia</h4>
+        <p>Sessões relaxantes e terapêuticas: alívio de tensão muscular, melhora circulatória e redução de estresse com protocolos personalizados.</p>
+      </article>
+      <article class="service">
+        <h4>SeiTai</h4>
+        <p>Prática japonesa restauradora que realinha o corpo e promove bem-estar integral, indicada para dores crônicas e equilíbrio postural.</p>
+      </article>
+      <article class="service">
+        <h4>HeadSpa</h4>
+        <p>Ritual especializado para relaxamento profundo do couro cabeludo, promovendo circulação, relaxamento e brilho capilar.</p>
+      </article>
+      <article class="service">
+        <h4>Pacotes Corporativos</h4>
+        <p>Programas mensais para empresas e grupos — bem-estar no trabalho com sessões de curto tempo e alta efetividade.</p>
+      </article>
+      <article class="service">
+        <h4>Consultoria e Workshops</h4>
+        <p>Formações e oficinas sobre autocuidado, ergonomia e práticas simples para incorporar no dia a dia.</p>
+      </article>
+    </section>
+
+    <section class="split">
+      <div>
+        <h3 id="sobre">Sobre o HIKARI</h3>
+        <p class="muted">HIKARI nasceu com a missão de oferecer terapias integradas que respeitam a singularidade de cada pessoa. Unimos técnicas tradicionais e modernas, priorizando segurança, acolhimento e resultados duradouros.</p>
+
+        <h3 id="depoimentos" style="margin-top:18px"></h3>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px">
+        
+        </div>
+      </div>
+
+      <aside>
+    
+
+          <div style="margin-top:14px;font-size:13px;color:var(--muted)">
+            <strong>Contato:</strong><br><br>
+            <a href="https://api.whatsapp.com/send/?phone=47988952809&text&type=phone_number&app_absent=0" target="_blank" rel="noopener">WhatsApp: (47) 98895-2809</a><br>
+            Raulino Kretzer, 387, Ituporanga - SC • Atendimento por hora
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      © <span id="ano"></span> HIKARI — Espaço de Terapias Integradas · Política de privacidade · Termos
+    </footer>
+  </div>
+
+  <script>
+    // Atualiza ano do rodapé
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    // Pequenas interatividades
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click', e=>{
+      e.preventDefault(); const target=document.querySelector(a.getAttribute('href'));
+      if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+    }));
+  </script>
+</body>
+</html>
